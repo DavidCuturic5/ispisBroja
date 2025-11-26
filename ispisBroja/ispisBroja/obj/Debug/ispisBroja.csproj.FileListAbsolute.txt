@@ -1,0 +1,7 @@
+C:\Users\Ucenik\source\repos\ispisBroja\ispisBroja\bin\Debug\ispisBroja.exe.config
+C:\Users\Ucenik\source\repos\ispisBroja\ispisBroja\bin\Debug\ispisBroja.exe
+C:\Users\Ucenik\source\repos\ispisBroja\ispisBroja\bin\Debug\ispisBroja.pdb
+C:\Users\Ucenik\source\repos\ispisBroja\ispisBroja\obj\Debug\ispisBroja.csproj.AssemblyReference.cache
+C:\Users\Ucenik\source\repos\ispisBroja\ispisBroja\obj\Debug\ispisBroja.csproj.CoreCompileInputs.cache
+C:\Users\Ucenik\source\repos\ispisBroja\ispisBroja\obj\Debug\ispisBroja.exe
+C:\Users\Ucenik\source\repos\ispisBroja\ispisBroja\obj\Debug\ispisBroja.pdb
